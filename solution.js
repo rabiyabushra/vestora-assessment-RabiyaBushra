@@ -36,6 +36,7 @@ async function main() {
         const paper = e.paper;
 
         const permissions = {
+
             faculty: ["CREATE", "SUBMIT"],
             verifier: ["VERIFY", "RETURN"],
             admin: ["APPROVE", "RETURN"]
@@ -64,6 +65,7 @@ async function main() {
                 valid = status === "Draft";
                 nextStatus = "Submitted";
                 break;
+
 
             case "VERIFY":
                 valid = status === "Submitted";
