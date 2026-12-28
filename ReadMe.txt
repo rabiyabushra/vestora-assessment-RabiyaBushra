@@ -53,3 +53,5 @@ refused as “not allowed”.
 
 for step 2)
 created a node.js application with simple ui and modified App.jsx and App.css
+frontend runs on http://localhost:5173 
+and server.js runs http://localhost:5000   
