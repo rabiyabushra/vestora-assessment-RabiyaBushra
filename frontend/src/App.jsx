@@ -31,7 +31,7 @@ function App() {
 
   return (
     <div className="container">
-      <h1>Question Paper Approval System</h1>
+      <h1>Question Paper Approvals</h1>
 
       <div className="search">
         <input

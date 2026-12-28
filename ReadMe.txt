@@ -20,3 +20,7 @@ Based on the solution.js file present in the solution folder to answer the quest
    Approved: 16 papers 
 
 3. 8 Approved papers have been returned atleast once
+
+
+Step 2: 
+created frontend folder used node.js and made a simple ui 

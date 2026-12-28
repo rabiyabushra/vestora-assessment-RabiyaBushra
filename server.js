@@ -14,6 +14,7 @@ let creators = {};
 let history = [];
 let seq = 1;
 
+
 function readCSV(file) {
     return new Promise((resolve, reject) => {
         const rows = [];
